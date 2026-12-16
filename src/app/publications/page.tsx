@@ -124,17 +124,6 @@ const PUBLICATIONS_JSONLD = [
   },
   {
     "@type": "ScholarlyArticle",
-    headline: "Neural Correlates of Belief Coding: An EEG Study on Neurophysiological Changes in a Novel Therapeutic Approach",
-    author: [
-      { "@type": "Person", name: "Abhijeet Satani" },
-      { "@type": "Person", name: "J. Cunningham" },
-    ],
-    datePublished: "2025",
-    isPartOf: { "@type": "Periodical", name: "Neuroscience Research Journal" },
-    publisher: { "@type": "Organization", name: "Satani Research Centre" },
-  },
-  {
-    "@type": "ScholarlyArticle",
     headline: "Heart Arrhythmia Detection Using LabVIEW GUI-Based Approach",
     author: [
       { "@type": "Person", name: "Abhijeet Satani" },
@@ -319,22 +308,9 @@ export default function PublicationsPage() {
             </div>
 
             {/* Publication 8 */}
-            <div className="border-b border-neutral-100 pb-10">
-              <h3 className="text-[20px] sm:text-[22px] font-bold text-neutral-900 leading-snug mb-2">
-                8. Neural Correlates of Belief Coding: An EEG Study on Neurophysiological Changes in a Novel Therapeutic Approach
-              </h3>
-              <p className="text-[14px] text-neutral-500 mb-3">
-                Satani, A., &amp; Cunningham, J. (2025) Neuroscience Research Journal
-              </p>
-              <p className="text-[15px] sm:text-[16px] text-neutral-600 leading-[1.7]">
-                This paper maps the neurophysiological changes associated with Belief Coding therapy using EEG, providing objective neural correlates for a psychotherapeutic approach and contributing to the evidence base for non-pharmacological mental health interventions.
-              </p>
-            </div>
-
-            {/* Publication 9 */}
             <div className="pb-4">
               <h3 className="text-[20px] sm:text-[22px] font-bold text-neutral-900 leading-snug mb-2">
-                9. Heart Arrhythmia Detection Using LabVIEW GUI-Based Approach
+                8. Heart Arrhythmia Detection Using LabVIEW GUI-Based Approach
               </h3>
               <p className="text-[14px] text-neutral-500 mb-1">
                 Satani, A., Damodar, D., Satani, B. (2018) IJATEE | ISSN: 2394-5443
