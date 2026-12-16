@@ -112,8 +112,7 @@ const PUBLICATIONS_JSONLD = [
   },
   {
     "@type": "ScholarlyArticle",
-    headline: "Innovative Approaches in Therapeutic Practices: The Framework of Belief Coding®",
-    author: [{ "@type": "Person", name: "J. Cunningham" }],
+    headline: "Innovative Approaches in Therapeutic Practices",
     datePublished: "2025",
     isPartOf: {
       "@type": "Periodical",
@@ -309,13 +308,13 @@ export default function PublicationsPage() {
             {/* Publication 7 */}
             <div className="border-b border-neutral-100 pb-10">
               <h3 className="text-[20px] sm:text-[22px] font-bold text-neutral-900 leading-snug mb-2">
-                7. Innovative Approaches in Therapeutic Practices: The Framework of Belief Coding®
+                7. Innovative Approaches in Therapeutic Practices
               </h3>
               <p className="text-[14px] text-neutral-500 mb-3">
-                Cunningham, J. (2025) International Journal of Scientific Research | Vol. 14, pp. 808–812
+                International Journal of Scientific Research (2025) | Vol. 14, pp. 808–812
               </p>
               <p className="text-[15px] sm:text-[16px] text-neutral-600 leading-[1.7]">
-                A theoretical and applied framework paper outlining the principles, methodology, and clinical application of Belief Coding® as an emerging therapeutic practice in neuropsychology and mental health.
+                A theoretical and applied framework paper outlining the principles, methodology, and clinical application of emerging therapeutic practices in neuropsychology and mental health.
               </p>
             </div>
 
