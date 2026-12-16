@@ -135,6 +135,18 @@ const PUBLICATIONS_JSONLD = [
     sameAs: "http://dx.doi.org/10.19101/IJATEE.2018.547013",
     publisher: { "@type": "Organization", name: "Satani Research Centre" },
   },
+  {
+    "@type": "ScholarlyArticle",
+    headline: "The Injured Donor Heart: A Narrative Review of Post-traumatic Myocardial Injury Mechanisms and Emerging Therapeutic Technologies",
+    author: [
+      { "@type": "Person", name: "Abhijeet Satani" },
+      { "@type": "Person", name: "Bharath Banavath" },
+    ],
+    datePublished: "2026-11-28",
+    isPartOf: { "@type": "Periodical", name: "Cureus" },
+    sameAs: "https://doi.org/10.7759/cureus.120381",
+    publisher: { "@type": "Organization", name: "Satani Research Centre" },
+  },
 ];
 
 const PUBLICATIONS_COLLECTION_JSONLD = {
@@ -308,7 +320,7 @@ export default function PublicationsPage() {
             </div>
 
             {/* Publication 8 */}
-            <div className="pb-4">
+            <div className="border-b border-neutral-100 pb-10">
               <h3 className="text-[20px] sm:text-[22px] font-bold text-neutral-900 leading-snug mb-2">
                 8. Heart Arrhythmia Detection Using LabVIEW GUI-Based Approach
               </h3>
@@ -320,6 +332,22 @@ export default function PublicationsPage() {
               </a>
               <p className="text-[15px] sm:text-[16px] text-neutral-600 leading-[1.7]">
                 An investigation into the early detection of cardiac arrhythmias using electrocardiogram signals and a LabVIEW-based monitoring system, demonstrating how accessible diagnostic technologies can support the timely identification of heart rhythm abnormalities.
+              </p>
+            </div>
+
+            {/* Publication 9 */}
+            <div className="pb-4">
+              <h3 className="text-[20px] sm:text-[22px] font-bold text-neutral-900 leading-snug mb-2">
+                9. The Injured Donor Heart: A Narrative Review of Post-traumatic Myocardial Injury Mechanisms and Emerging Therapeutic Technologies
+              </h3>
+              <p className="text-[14px] text-neutral-500 mb-1">
+                Satani, A., &amp; Banavath, B. (2026) Cureus | Published November 28, 2026
+              </p>
+              <a href="https://doi.org/10.7759/cureus.120381" target="_blank" rel="noopener noreferrer" className="text-[13px] text-accent hover:underline mb-3 inline-block break-all">
+                https://doi.org/10.7759/cureus.120381
+              </a>
+              <p className="text-[15px] sm:text-[16px] text-neutral-600 leading-[1.7]">
+                A narrative review examining the mechanisms of post-traumatic myocardial injury in donor hearts — including neurohormonal surges, ischemia-reperfusion injury, and microvascular dysfunction — alongside emerging preservation and resuscitation technologies such as normothermic machine perfusion.
               </p>
             </div>
           </div>
