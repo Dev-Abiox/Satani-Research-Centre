@@ -1,7 +1,7 @@
 const http = require("http");
 
 const BASE = "http://localhost:3000";
-const PAGES = ["/", "/team", "/insights", "/projects", "/publications"];
+const PAGES = ["/", "/insights", "/projects", "/publications"];
 
 function fetchTimed(url) {
   return new Promise((resolve) => {

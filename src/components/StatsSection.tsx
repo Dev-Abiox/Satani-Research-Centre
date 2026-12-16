@@ -53,24 +53,6 @@ const tabContent = [
     link: "/research-topics",
     ctaLabel: "Explore our research topics",
   },
-  {
-    label: "Team",
-    stats: [
-      {
-        value: "35+",
-        label: "researchers, scientists, and engineers working across neuroscience and biomedical innovation",
-      },
-      {
-        value: "9",
-        label: "core research team members spanning BCI, clinical neuroscience, computation, and microbiology",
-      },
-    ],
-    imageUrl: "/images/Stats/Team.jpg",
-    overlayText:
-      "A diverse, passionate, and multidisciplinary team united by a shared commitment to advancing neuroscience for the benefit of humanity.",
-    link: "/team",
-    ctaLabel: "Meet the research team",
-  },
 ];
 
 export default function StatsSection() {
@@ -210,7 +192,7 @@ export default function StatsSection() {
       </div>
 
       {/* Tabs with sweep progress bar */}
-      <div className="grid grid-cols-4 gap-x-1 sm:gap-x-3">
+      <div className="grid grid-cols-3 gap-x-1 sm:gap-x-3">
         {tabContent.map((tab, i) => {
           const isActive = activeTab === i;
           return (

@@ -8,7 +8,6 @@ import Link from "next/link";
 const linkUrls: Record<string, string> = {
   "About Us": "/about",
   "Our Mission": "/our-mission",
-  "Team": "/team",
   "Research Topic": "/research-topics",
   "Patent": "/patents",
   "Preprint": "/publications?section=preprints",
@@ -26,7 +25,7 @@ const linkUrls: Record<string, string> = {
 const getLinkUrl = (link: string) => linkUrls[link] || "#";
 
 const menuPathPrefixes: Record<string, string[]> = {
-  Company: ["/about", "/our-mission", "/team", "/careers"],
+  Company: ["/about", "/our-mission", "/careers"],
   Publications: ["/patents", "/publications", "/insights"],
   Projects: ["/research-topics", "/projects", "/resources"],
   "Lab Tools": ["/lab-tools"],
@@ -40,7 +39,7 @@ const menuItems: { label: string; columns: { heading: string; links: MenuLink[] 
     columns: [
       {
         heading: "Organisation",
-        links: ["About Us", "Our Mission", "Team"],
+        links: ["About Us", "Our Mission"],
       },
       {
         heading: "Join Us",

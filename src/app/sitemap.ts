@@ -24,7 +24,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "",
     "/about",
     "/our-mission",
-    "/team",
     "/research-topics",
     "/projects",
     "/publications",
