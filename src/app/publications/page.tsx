@@ -135,15 +135,6 @@ const PUBLICATIONS_JSONLD = [
   },
   {
     "@type": "ScholarlyArticle",
-    headline: "EEG-Based Evidence for Belief Coding Therapy in Treating Mental Disorders: A Cross-Sectional Interventional Study",
-    author: [{ "@type": "Person", name: "Abhijeet Satani" }],
-    datePublished: "2025-08-27",
-    isPartOf: { "@type": "Periodical", name: "Cureus" },
-    sameAs: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12490638",
-    publisher: { "@type": "Organization", name: "Satani Research Centre" },
-  },
-  {
-    "@type": "ScholarlyArticle",
     headline: "Heart Arrhythmia Detection Using LabVIEW GUI-Based Approach",
     author: [
       { "@type": "Person", name: "Abhijeet Satani" },
@@ -153,21 +144,6 @@ const PUBLICATIONS_JSONLD = [
     datePublished: "2018",
     isPartOf: { "@type": "Periodical", name: "IJATEE" },
     sameAs: "http://dx.doi.org/10.19101/IJATEE.2018.547013",
-    publisher: { "@type": "Organization", name: "Satani Research Centre" },
-  },
-  {
-    "@type": "ScholarlyArticle",
-    headline: "An Exploratory Clinical Study of Structured Psychological Intervention for Menopausal Symptom Management",
-    author: [
-      { "@type": "Person", name: "E. Barwick" },
-      { "@type": "Person", name: "J. Cox" },
-      { "@type": "Person", name: "T. L. Wilson" },
-      { "@type": "Person", name: "V. Turner" },
-      { "@type": "Person", name: "A. Borah" },
-    ],
-    datePublished: "2026-04-20",
-    isPartOf: { "@type": "Periodical", name: "Cureus", volumeNumber: "18", issueNumber: "4" },
-    sameAs: "http://dx.doi.org/10.7759/cureus.107380",
     publisher: { "@type": "Organization", name: "Satani Research Centre" },
   },
 ];
@@ -356,25 +332,9 @@ export default function PublicationsPage() {
             </div>
 
             {/* Publication 9 */}
-            <div className="border-b border-neutral-100 pb-10">
+            <div className="pb-4">
               <h3 className="text-[20px] sm:text-[22px] font-bold text-neutral-900 leading-snug mb-2">
-                9. EEG-Based Evidence for Belief Coding Therapy in Treating Mental Disorders: A Cross-Sectional Interventional Study
-              </h3>
-              <p className="text-[14px] text-neutral-500 mb-1">
-                Satani, A. (2025) Cureus | Published August 27, 2025
-              </p>
-              <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12490638" target="_blank" rel="noopener noreferrer" className="text-[13px] text-accent hover:underline mb-3 inline-block break-all">
-                https://pmc.ncbi.nlm.nih.gov/articles/PMC12490638
-              </a>
-              <p className="text-[15px] sm:text-[16px] text-neutral-600 leading-[1.7]">
-                This study presents EEG-based neurophysiological evidence for the efficacy of Belief Coding Therapy in treating anxiety and mental health disorders, establishing an objective neural basis for a novel therapeutic approach.
-              </p>
-            </div>
-
-            {/* Publication 10 */}
-            <div className="border-b border-neutral-100 pb-10">
-              <h3 className="text-[20px] sm:text-[22px] font-bold text-neutral-900 leading-snug mb-2">
-                10. Heart Arrhythmia Detection Using LabVIEW GUI-Based Approach
+                9. Heart Arrhythmia Detection Using LabVIEW GUI-Based Approach
               </h3>
               <p className="text-[14px] text-neutral-500 mb-1">
                 Satani, A., Damodar, D., Satani, B. (2018) IJATEE | ISSN: 2394-5443
@@ -384,22 +344,6 @@ export default function PublicationsPage() {
               </a>
               <p className="text-[15px] sm:text-[16px] text-neutral-600 leading-[1.7]">
                 An investigation into the early detection of cardiac arrhythmias using electrocardiogram signals and a LabVIEW-based monitoring system, demonstrating how accessible diagnostic technologies can support the timely identification of heart rhythm abnormalities.
-              </p>
-            </div>
-
-            {/* Publication 11 */}
-            <div className="pb-4">
-              <h3 className="text-[20px] sm:text-[22px] font-bold text-neutral-900 leading-snug mb-2">
-                11. An Exploratory Clinical Study of Structured Psychological Intervention for Menopausal Symptom Management
-              </h3>
-              <p className="text-[14px] text-neutral-500 mb-1">
-                Barwick E, Cox J, Wilson TL, Turner V, Borah A. Cureus. 2026 Apr 20;18(4):e107380.
-              </p>
-              <a href="http://dx.doi.org/10.7759/cureus.107380" target="_blank" rel="noopener noreferrer" className="text-[13px] text-accent hover:underline mb-3 inline-block break-all">
-                http://dx.doi.org/10.7759/cureus.107380
-              </a>
-              <p className="text-[15px] sm:text-[16px] text-neutral-600 leading-[1.7]">
-                An exploratory investigation into the effects of a structured psychological intervention on emotional regulation and cognitive well-being, providing insights into how non-pharmacological approaches may support improvements in mental health and quality of life.
               </p>
             </div>
           </div>
@@ -529,7 +473,7 @@ export default function PublicationsPage() {
             </div>
 
             {/* Preprint 2 */}
-            <div className="border-b border-neutral-100 pb-10">
+            <div className="pb-4">
               <h3 className="text-[20px] sm:text-[22px] font-bold text-neutral-900 leading-snug mb-2">
                 2. Evolving Strategies in Donor Heart Preservation: From Static Cold Storage to Machine Perfusion and Pharmacological Repair
               </h3>
@@ -538,19 +482,6 @@ export default function PublicationsPage() {
               </p>
               <p className="text-[15px] sm:text-[16px] text-neutral-600 leading-[1.7]">
                 A comprehensive review and investigation of donor heart preservation strategies, tracing the evolution from conventional static cold storage to advanced machine perfusion and pharmacological intervention — contributing to the science of cardiac transplantation.
-              </p>
-            </div>
-
-            {/* Preprint 3 */}
-            <div className="pb-4">
-              <h3 className="text-[20px] sm:text-[22px] font-bold text-neutral-900 leading-snug mb-2">
-                3. Harnessing Belief Coding® to Address Modern Mental Disorders: A Neuropsychological Therapeutic Model
-              </h3>
-              <p className="text-[14px] text-neutral-500 mb-3">
-                Satani, A., &amp; Cunningham, J. (2025) bioRxiv: The Preprint Server for Biology
-              </p>
-              <p className="text-[15px] sm:text-[16px] text-neutral-600 leading-[1.7]">
-                A neuropsychological framework for applying Belief Coding® to contemporary mental health disorders, presenting a novel therapeutic model grounded in neuroscience and validated through clinical observation.
               </p>
             </div>
           </div>

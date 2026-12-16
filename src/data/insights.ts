@@ -8,13 +8,6 @@ export interface InsightArticle {
 
 export const articles: InsightArticle[] = [
   {
-    id: "1",
-    title: "Renowned Scientist Abhijeet Satani from India Invited to Contribute to DBS Surgery in London",
-    imageUrl: "/images/news/News1.jpg",
-    date: "May 27, 2025",
-    slug: "dbs-surgery-london",
-  },
-  {
     id: "2",
     title: "Neuroscientist Abhijeet Satani unveils Cognitively Operated System in Ahmedabad",
     imageUrl: "/images/news/News2.jpg",

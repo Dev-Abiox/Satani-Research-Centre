@@ -15,27 +15,6 @@ export interface ArticleContent {
 
 export const articleContents: ArticleContent[] = [
   {
-    slug: "dbs-surgery-london",
-    title: "Renowned Scientist Abhijeet Satani from India Invited to Contribute to DBS Surgery in London",
-    date: "May 27, 2025",
-    location: "New Delhi, India",
-    imageUrl: "/images/news/News1.jpg",
-    breadcrumbLabel: "DBS Surgery in London",
-    content: [
-      { type: "paragraph", text: "Renowned Indian scientist, Abhijeet Satani, has received a prestigious invitation to assist in a groundbreaking deep brain stimulation (DBS) surgery in London. The surgery aims to treat a patient suffering from cocaine addiction and will utilize Abhijeet's patent technology, the 'Brain-Computer Interface Module,' showcasing his innovative contributions to medical science." },
-      { type: "paragraph", text: "Abhijeet Satani is highly acclaimed for his groundbreaking research in neuroscience, radiology, prosthetics, phantom limbs, and general anatomy. His invention of the Brain-Computer Interface and alternative nervous system has garnered international recognition. Through his extensive research, Abhijeet focuses on understanding the complexities of the human brain, brain development, the impact of external interactions, and bridging human inefficiencies using technology. His pioneering work has resulted in numerous patents and citations by esteemed scientists." },
-      { type: "paragraph", text: "Deep brain stimulation involves implanting a brain pacemaker that delivers electrical impulses to targeted areas of the brain. It has shown promise in treating various neurological disorders, and now the surgical team in London aims to explore its potential in addressing addiction." },
-      { type: "paragraph", text: "Abhijeet Satani's 'Brain-Computer Interface Module' has revolutionized the field of neurology. This innovative technology provides real-time feedback to surgeons, offering live signals of a patient's brain activity during surgery. Its advantages include reducing the need for repetitive procedures and saving time and resources. Abhijeet's remarkable contribution has earned him a patent." },
-      { type: "paragraph", text: "The invitation extended to Abhijeet to assist in the London surgery is a moment of immense pride for India and highlights the country's significant contributions to global healthcare. India's medical community has long been revered for its expertise and innovative solutions, and Abhijeet's involvement in this surgery further solidifies its position as a leader in medical advancements." },
-      { type: "paragraph", text: "Applying deep brain stimulation to address addiction represents a paradigm shift in substance abuse treatment. By targeting specific brain regions associated with addiction, this surgery offers hope for individuals struggling with substance dependency." },
-      { type: "paragraph", text: "Abhijeet's patent technology has the potential to revolutionize global health systems and policies. The medical community eagerly awaits the outcome of the London surgery, as its success could pave the way for a new approach to addiction treatment." },
-      { type: "paragraph", text: "Dr. Collins, the head of the surgical team, expressed enthusiasm and confidence in Abhijeet's expertise. She believes that \"this collaboration has the potential to change the lives of countless individuals battling addiction.\"" },
-      { type: "paragraph", text: "The highly anticipated surgery is scheduled to take place next month at a renowned London hospital, with experts from around the world closely monitoring the procedure. The outcome of this groundbreaking surgery could provide new hope for addicts and prompt a reevaluation of addiction treatment strategies globally." },
-      { type: "paragraph", text: "As Abhijeet Satani prepares for this historic journey, the world eagerly anticipates the results of the surgery and its potential implications on addiction treatment and healthcare policies. His involvement in this London surgery exemplifies the power of collaboration and the transformative impact of scientific advancements on society." },
-      { type: "paragraph", text: "India takes immense pride in the accomplishments of exceptional scientists like Abhijeet Satani, highlighting the country's commitment to advancing healthcare for the betterment of humanity. This milestone serves as a reminder that scientific innovations transcend borders and have the potential to revolutionize global health systems and policies." },
-    ],
-  },
-  {
     slug: "cognitively-operated-system",
     title: "Neuroscientist Abhijeet Satani unveils Cognitively Operated System in Ahmedabad",
     date: "June 18, 2025",

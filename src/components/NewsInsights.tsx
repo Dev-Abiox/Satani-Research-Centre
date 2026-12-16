@@ -7,14 +7,6 @@ import Image from "next/image";
 const articles = [
   {
     tag: "Featured News",
-    title: "Renowned Scientist Abhijeet Satani from India Invited to Contribute to DBS Surgery in London",
-    description:
-      "Abhijeet Satani's Brain-Computer Interface Module provides real-time feedback to surgeons, offering live signals of a patient's brain activity.",
-    imageUrl: "/images/news/News1.jpg",
-    slug: "dbs-surgery-london",
-  },
-  {
-    tag: "Featured News",
     title: "Neuroscientist Abhijeet Satani unveils Cognitively Operated System in Ahmedabad",
     description:
       "The patented COS platform enables direct device control through neural signals — a landmark in brain-computer interface technology.",

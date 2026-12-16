@@ -40,7 +40,6 @@ const IMAGES = [
   "public/images/Team/Riya Tiwari.jpg",
   "public/images/Team/Bipin Parmar.jpg",
   // News / Insights
-  "public/images/news/News1.jpg",
   "public/images/news/News2.jpg",
   "public/images/news/News3.jpg",
   "public/images/news/News4.jpg",

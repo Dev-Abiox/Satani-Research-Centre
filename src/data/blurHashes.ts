@@ -27,7 +27,6 @@ export const blurHashes: Record<string, string> = {
   "/images/Team/Akash Iyer.jpg": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAABQAgCdASoMAA8AA4BaJagCdAEUVCaimLYpNMAA/ugWTdKoOX8Iv4JaS+6OMtHt0WU3wxrTJcMCnPhifyiAvEBKHG1as4h9a5X1oDn+aUtdA+WgAAA=",
   "/images/Team/Riya Tiwari.jpg": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAABQAgCdASoMAA8AA4BaJZACdH8AE6lLivlW24AA/vPgpUKP54KWZGK0i85vexNm8NxNpjH1ovJ72pE2xfIpMLDNqqIW7Tq14rrVNdp9xXkN35tgACxZqXAapAvZMTAA",
   "/images/Team/Bipin Parmar.jpg": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoMAA8AA4BaJagCdADdLIj/7wAA/ugnMbma+tijl12N2vePGiyscsctapkzVHK+TZt3Qruyq73XVqRG+Cbgxju71VjyrBVbpRQWUviUCAAAAA==",
-  "/images/news/News1.jpg": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoMAAgAA4BaJbACdAYvXaXTFQAA4BqlLxhDCfSWBg3Z5dct7uTEEK8fK5VxBXGnwPylDB5V+E0HdPQzITH5v7tvine/dea7HSEAAA==",
   "/images/news/News2.jpg": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAABwAQCdASoMAAgAA4BaJQAASlDCNgD7ornTMwRNSBeY2fMuGJ8iED2SwpVJJXgJ5K6VY69tKmK8JxTeP1MHXuDugYUDMfFKA/gAAA==",
   "/images/news/News3.jpg": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACwAQCdASoMAAcAA4BaJYgC7AD1O/qgAPaohFH7+TOenqLC3G2ACXzCkayAPzas9r+rHdziSv0gAA==",
   "/images/news/News4.jpg": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAQCdASoMAAcAA4BaJZwAAmf7GlV4APyshP1qTalA+j2TqokobZSFvfUSKLvepZ6Jv2wuWfcuEMTGZKCHbAS18jkDql3GSDpCCCgA",

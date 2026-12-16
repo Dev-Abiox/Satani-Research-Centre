@@ -46,7 +46,6 @@ export default function Home() {
       <MediaCTA />
       <TabbedContent />
       <EventsSection heading="Patent" />
-      <EventsSection heading="Publications" />
       <CareerCTA />
       <NewsInsights />
       <EventsSection heading="Resources" />

@@ -60,20 +60,6 @@ const nextConfig = {
       { source: "/positions.html", destination: "/careers", permanent: true },
       { source: "/jobs.html", destination: "/careers", permanent: true },
       { source: "/career.html", destination: "/careers", permanent: true },
-      // "Renowned Scientist Abhijeet..." sitelink -> DBS article
-      // CONFIRMED via Google site: search
-      {
-        source:
-          "/renowned-scientist-abhijeet-satani-from-india-invited-to-contribute-to-dbs-surgery-in-london.html",
-        destination: "/insights/dbs-surgery-london",
-        permanent: true,
-      },
-      { source: "/dbs-surgery-london.html", destination: "/insights/dbs-surgery-london", permanent: true },
-      { source: "/dbs-surgery.html", destination: "/insights/dbs-surgery-london", permanent: true },
-      { source: "/renowned-scientist.html", destination: "/insights/dbs-surgery-london", permanent: true },
-      { source: "/renowned-scientist-abhijeet.html", destination: "/insights/dbs-surgery-london", permanent: true },
-      { source: "/abhijeet-dbs.html", destination: "/insights/dbs-surgery-london", permanent: true },
-      { source: "/abhijeet-satani-dbs.html", destination: "/insights/dbs-surgery-london", permanent: true },
       // "Neuroscientist Abhijeet Satani..." sitelink -> COS article
       // CONFIRMED via Google site: search
       {
