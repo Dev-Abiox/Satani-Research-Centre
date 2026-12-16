@@ -13,6 +13,18 @@ export const metadata: Metadata = {
 const PUBLICATIONS_JSONLD = [
   {
     "@type": "ScholarlyArticle",
+    headline: "The Injured Donor Heart: A Narrative Review of Post-traumatic Myocardial Injury Mechanisms and Emerging Therapeutic Technologies",
+    author: [
+      { "@type": "Person", name: "Abhijeet Satani" },
+      { "@type": "Person", name: "Bharath Banavath" },
+    ],
+    datePublished: "2026-11-28",
+    isPartOf: { "@type": "Periodical", name: "Cureus" },
+    sameAs: "https://doi.org/10.7759/cureus.120381",
+    publisher: { "@type": "Organization", name: "Satani Research Centre" },
+  },
+  {
+    "@type": "ScholarlyArticle",
     headline: "Modern Day High: The Neurocognitive Impact of Social Media Usage",
     author: [
       { "@type": "Person", name: "Abhijeet Satani" },
@@ -134,18 +146,6 @@ const PUBLICATIONS_JSONLD = [
     sameAs: "http://dx.doi.org/10.19101/IJATEE.2018.547013",
     publisher: { "@type": "Organization", name: "Satani Research Centre" },
   },
-  {
-    "@type": "ScholarlyArticle",
-    headline: "The Injured Donor Heart: A Narrative Review of Post-traumatic Myocardial Injury Mechanisms and Emerging Therapeutic Technologies",
-    author: [
-      { "@type": "Person", name: "Abhijeet Satani" },
-      { "@type": "Person", name: "Bharath Banavath" },
-    ],
-    datePublished: "2026-11-28",
-    isPartOf: { "@type": "Periodical", name: "Cureus" },
-    sameAs: "https://doi.org/10.7759/cureus.120381",
-    publisher: { "@type": "Organization", name: "Satani Research Centre" },
-  },
 ];
 
 const PUBLICATIONS_COLLECTION_JSONLD = {
@@ -224,7 +224,23 @@ export default function PublicationsPage() {
             {/* Publication 1 */}
             <div className="border-b border-neutral-100 pb-10">
               <h3 className="text-[20px] sm:text-[22px] font-bold text-neutral-900 leading-snug mb-2">
-                1. Modern Day High: The Neurocognitive Impact of Social Media Usage
+                1. The Injured Donor Heart: A Narrative Review of Post-traumatic Myocardial Injury Mechanisms and Emerging Therapeutic Technologies
+              </h3>
+              <p className="text-[14px] text-neutral-500 mb-1">
+                Satani, A., &amp; Banavath, B. (2026) Cureus | Published November 28, 2026
+              </p>
+              <a href="https://doi.org/10.7759/cureus.120381" target="_blank" rel="noopener noreferrer" className="text-[13px] text-accent hover:underline mb-3 inline-block break-all">
+                https://doi.org/10.7759/cureus.120381
+              </a>
+              <p className="text-[15px] sm:text-[16px] text-neutral-600 leading-[1.7]">
+                A narrative review examining the mechanisms of post-traumatic myocardial injury in donor hearts — including neurohormonal surges, ischemia-reperfusion injury, and microvascular dysfunction — alongside emerging preservation and resuscitation technologies such as normothermic machine perfusion.
+              </p>
+            </div>
+
+            {/* Publication 2 */}
+            <div className="border-b border-neutral-100 pb-10">
+              <h3 className="text-[20px] sm:text-[22px] font-bold text-neutral-900 leading-snug mb-2">
+                2. Modern Day High: The Neurocognitive Impact of Social Media Usage
               </h3>
               <p className="text-[14px] text-neutral-500 mb-1">
                 Satani, A., Satani, K. K., Barodia, P., &amp; Joshi, H. (2025) Cureus | Published July 8, 2025
@@ -237,10 +253,10 @@ export default function PublicationsPage() {
               </p>
             </div>
 
-            {/* Publication 2 */}
+            {/* Publication 3 */}
             <div className="border-b border-neutral-100 pb-10">
               <h3 className="text-[20px] sm:text-[22px] font-bold text-neutral-900 leading-snug mb-2">
-                2. Electroencephalography-Based Assessment of Neural Responses in Typical and Atypical Children During Dental Treatment
+                3. Electroencephalography-Based Assessment of Neural Responses in Typical and Atypical Children During Dental Treatment
               </h3>
               <p className="text-[14px] text-neutral-500 mb-3">
                 Satani, A., Bafna, Y., Fernandes, S., Barodia, P., Patel, D., Joshi, H., &amp; Parmar, D. (2025) Medical Research Archives | Volume 8, Issue 3, pp. 9–14
@@ -250,10 +266,10 @@ export default function PublicationsPage() {
               </p>
             </div>
 
-            {/* Publication 3 */}
+            {/* Publication 4 */}
             <div className="border-b border-neutral-100 pb-10">
               <h3 className="text-[20px] sm:text-[22px] font-bold text-neutral-900 leading-snug mb-2">
-                3. Impact of Electromagnetic Fields on Circadian Rhythms: Molecular and Physiological Insights
+                4. Impact of Electromagnetic Fields on Circadian Rhythms: Molecular and Physiological Insights
               </h3>
               <p className="text-[14px] text-neutral-500 mb-1">
                 Tbahriti, H.F., Satani, A., Benbernou, M., et al. (2026) Sleep Biol. Rhythms 24, 195–214
@@ -266,10 +282,10 @@ export default function PublicationsPage() {
               </p>
             </div>
 
-            {/* Publication 4 */}
+            {/* Publication 5 */}
             <div className="border-b border-neutral-100 pb-10">
               <h3 className="text-[20px] sm:text-[22px] font-bold text-neutral-900 leading-snug mb-2">
-                4. Effects of Spirituality on Neural Pathway in the Brain: An EEG Study of Sanskrit Mantra Vocalization
+                5. Effects of Spirituality on Neural Pathway in the Brain: An EEG Study of Sanskrit Mantra Vocalization
               </h3>
               <p className="text-[14px] text-neutral-500 mb-3">
                 Satani, A., Barodia, P., &amp; Satani, B. (2024) Medical Research Archives | Volume 13, Issue 2, pp. 1–5
@@ -279,10 +295,10 @@ export default function PublicationsPage() {
               </p>
             </div>
 
-            {/* Publication 5 */}
+            {/* Publication 6 */}
             <div className="border-b border-neutral-100 pb-10">
               <h3 className="text-[20px] sm:text-[22px] font-bold text-neutral-900 leading-snug mb-2">
-                5. BiASE: Bidirectional Arrhythmia Sequence Extractor for Enhanced Electrocardiogram-Based Classification
+                6. BiASE: Bidirectional Arrhythmia Sequence Extractor for Enhanced Electrocardiogram-Based Classification
               </h3>
               <p className="text-[14px] text-neutral-500 mb-3">
                 Satani, A., Barodia, P., &amp; Satani, B. (2024) Medical Research Archives | Volume 12, Issue 7
@@ -292,10 +308,10 @@ export default function PublicationsPage() {
               </p>
             </div>
 
-            {/* Publication 6 */}
+            {/* Publication 7 */}
             <div className="border-b border-neutral-100 pb-10">
               <h3 className="text-[20px] sm:text-[22px] font-bold text-neutral-900 leading-snug mb-2">
-                6. Innovative Approach: Facial Recognition and Event-Related Potential for Early Detection of Alzheimer&apos;s Disease
+                7. Innovative Approach: Facial Recognition and Event-Related Potential for Early Detection of Alzheimer&apos;s Disease
               </h3>
               <p className="text-[14px] text-neutral-500 mb-3">
                 Satani, A., Kaiser, D., &amp; Barodia, P. (2024) Medical Research Archives | Volume 13, Issue 5, pp. 1156–1163
@@ -305,10 +321,10 @@ export default function PublicationsPage() {
               </p>
             </div>
 
-            {/* Publication 7 */}
+            {/* Publication 8 */}
             <div className="border-b border-neutral-100 pb-10">
               <h3 className="text-[20px] sm:text-[22px] font-bold text-neutral-900 leading-snug mb-2">
-                7. Innovative Approaches in Therapeutic Practices
+                8. Innovative Approaches in Therapeutic Practices
               </h3>
               <p className="text-[14px] text-neutral-500 mb-3">
                 International Journal of Scientific Research (2025) | Vol. 14, pp. 808–812
@@ -318,10 +334,10 @@ export default function PublicationsPage() {
               </p>
             </div>
 
-            {/* Publication 8 */}
-            <div className="border-b border-neutral-100 pb-10">
+            {/* Publication 9 */}
+            <div className="pb-4">
               <h3 className="text-[20px] sm:text-[22px] font-bold text-neutral-900 leading-snug mb-2">
-                8. Heart Arrhythmia Detection Using LabVIEW GUI-Based Approach
+                9. Heart Arrhythmia Detection Using LabVIEW GUI-Based Approach
               </h3>
               <p className="text-[14px] text-neutral-500 mb-1">
                 Satani, A., Damodar, D., Satani, B. (2018) IJATEE | ISSN: 2394-5443
@@ -331,22 +347,6 @@ export default function PublicationsPage() {
               </a>
               <p className="text-[15px] sm:text-[16px] text-neutral-600 leading-[1.7]">
                 An investigation into the early detection of cardiac arrhythmias using electrocardiogram signals and a LabVIEW-based monitoring system, demonstrating how accessible diagnostic technologies can support the timely identification of heart rhythm abnormalities.
-              </p>
-            </div>
-
-            {/* Publication 9 */}
-            <div className="pb-4">
-              <h3 className="text-[20px] sm:text-[22px] font-bold text-neutral-900 leading-snug mb-2">
-                9. The Injured Donor Heart: A Narrative Review of Post-traumatic Myocardial Injury Mechanisms and Emerging Therapeutic Technologies
-              </h3>
-              <p className="text-[14px] text-neutral-500 mb-1">
-                Satani, A., &amp; Banavath, B. (2026) Cureus | Published November 28, 2026
-              </p>
-              <a href="https://doi.org/10.7759/cureus.120381" target="_blank" rel="noopener noreferrer" className="text-[13px] text-accent hover:underline mb-3 inline-block break-all">
-                https://doi.org/10.7759/cureus.120381
-              </a>
-              <p className="text-[15px] sm:text-[16px] text-neutral-600 leading-[1.7]">
-                A narrative review examining the mechanisms of post-traumatic myocardial injury in donor hearts — including neurohormonal surges, ischemia-reperfusion injury, and microvascular dysfunction — alongside emerging preservation and resuscitation technologies such as normothermic machine perfusion.
               </p>
             </div>
           </div>
